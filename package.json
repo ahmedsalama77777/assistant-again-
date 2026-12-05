@@ -1,0 +1,20 @@
+{
+  "name": "mosaed-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "مساعد - بوت واتساب ذكي بالذكاء الاصطناعي (جيميناي) خفيف ومناسب لاستضافة 512MB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@whiskeysockets/baileys": "^6.7.16",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
